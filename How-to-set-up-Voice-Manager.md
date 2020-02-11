@@ -1,3 +1,6 @@
+## Upgrade
+If you don't really care about safety and just want new features, you can simply give the bot new permissions - manage roles, mute and deafen. Here, you're all set!
+
 ## Default setup
 1. Invite the bot using [this link](https://discordapp.com/api/oauth2/authorize?client_id=601347755046076427&permissions=297798672&scope=bot) and accept all requested permissions
 2. Learn the ID of a voice channel that you're gonna use as a lobby.
