@@ -44,3 +44,34 @@ In all instances where bot requires any name (channel, lobby, category), bot ign
 ### Name resolution
 In all instance where bot requires any name (channel, lobby), you can instead use ID. This comes with the added benefit that you can affect several channels at the same time. For example, `!vm permissions "708697694109171805 708696562620039297 708696491916787782 708694305694285876" manage on` will turn on the `manage` permission on all listed channels.
 The only partial exception is `target` command, where you can list only one category or server (since there can only be one target). `!vm target "708697694109171805 708696562620039297 708696491916787782 708694305694285876" 708701539887349762` still works.
+
+## Permissions
+### Manage Roles
+This permission is required to give hosts some of their privileges. You can safely disable this permission if you're not going to use permissions `manage`, `mute`, `deafen` or `disconnect`.
+
+### Manage Channels
+This permission is required to create new channels and manage them afterwards. Bot won't be able to function without this permission.
+
+### Read Messages
+S/E. Bot won't be able to function without this permission.
+
+### Send Messages
+S/E. Bot's functionality will be severely limited without this permission.
+
+### Manage Messages
+This permission is required to remove user's reactions on bot's widget. You can safely disable this permission if you're not going to use bot's widget.
+
+### Add Reactions
+This permission is required to create reactions on bot's widget. You can safely disable this permission if you're not going to use bot's widget.
+
+### Connect
+Strangely, this permission is required to manage voice channels. Bot may work unpredictably without this permission. I don't know either, it's not even documented in api docs :\
+
+### Mute Members
+This permission is required to give hosts `mute` privilege. You can safely disable this permission if you're not going to use this permission.
+
+### Deafen Members
+This permission is required to give hosts `deafen` privilege. You can safely disable this permission if you're not going to use this permission.
+
+### Move Members
+This permission is required to give hosts `disconnect` privilege. You can safely disable this permission if you're not going to use this permission.
