@@ -15,10 +15,9 @@ By default, new channels will appear in the same category as the lobby. You can 
 
 ### Host permissions
 You can give your users a lot of control over their channels using `permissions`. There are seven permissions in total that you can enable, each giving its own benefits. 
-* `mute` - bot will give channel host "Mute Members" permission, that will allow them to server mute people in their channel.
-* `deafen` - bot will give channel host "Deafen Members" permission, that will allow them to server deafen people in their channel.
-* `disconnect` - bot will give channel host "Move Members" permission, that will allow them to kick people from their channel.
-* `manage` - bot will give channel host "Manage Channels" permission, so they will be able to edit their channel name, capacity and bitrate, and lets hosts delete their channel prematurely. This also automatically allows use of all host commands.
+* `mute` - allows use of host command `mute`.
+* `disconnect` - allows use of host commands `whitelist` and `blacklist`. Also, bot will give channel host "Move Members" permission, that will allow them to kick people from their channel.
+* `manage` - bot will give channel host "Manage Channels" permission, so they will be able to edit their channel name, capacity and bitrate, and lets hosts delete their channel prematurely. This also automatically allows use of host commands below.
 * `name` - allows use of host command `name`.
 * `capacity` - allows use of host command `capacity`.
 * `bitrate` - allows use of host command `bitrate`.
@@ -65,13 +64,10 @@ This permission is required to remove user's reactions on bot's widget. You can 
 This permission is required to create reactions on bot's widget. You can safely disable this permission if you're not going to use bot's widget.
 
 ### Connect
-Strangely, this permission is required to manage voice channels. Bot may work unpredictably without this permission. I don't know either, it's not even documented in api docs :\
+Strangely, this permission is required to manage voice channels. Bot may work unpredictably without this permission. It's also required for `whitelist` and `blacklist` host commands to function
 
-### Mute Members
-This permission is required to give hosts `mute` privilege. You can safely disable this permission if you're not going to use this permission.
-
-### Deafen Members
-This permission is required to give hosts `deafen` privilege. You can safely disable this permission if you're not going to use this permission.
+### Speak
+This permission is required for `mute` host command to function.
 
 ### Move Members
-This permission is required to give hosts `disconnect` privilege. You can safely disable this permission if you're not going to use this permission.
+This permission is required to give hosts with `moderate` permission ability to disconnect users. You can safely disable this permission if you're not going to use this.
