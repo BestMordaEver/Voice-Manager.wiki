@@ -33,7 +33,7 @@ Any control the bot gives, it gives over the room that the host is in. That cont
 If you want to activate everything, type `vm!lobbies permissions manage moderate allow`, this will give full set of privileges.
 
 ### Companion text chats
-Bot can create text chats along with rooms. To enable them, select a lobby and type `vm!lobbies companions enable`. Those chats will be visible only to users, that are in the room, and will get deleted along their room. You can change default chat name and category using subcommands of `vm!companions`.
+Bot can create text chats along with rooms. To enable them, select a lobby and type `vm!lobbies companion enable`. Those chats will be visible only to users, that are in the room, and will get deleted along their room. You can change default chat name and category using subcommands of `vm!companion`.
 
 ### Matchmaking lobbies
 Matchmaking lobbies are a special type of lobbies, that move users to already existing channels. They will always respect channel capacity and reservations. You can create them with `vm!matchmaking add <channel_name>` and see existing matchmaking lobbies with `vm!matchmaking`.
