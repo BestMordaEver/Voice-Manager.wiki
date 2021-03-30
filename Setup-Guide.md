@@ -1,6 +1,6 @@
 ## Default setup
 ### Invite
-Invite the bot using [this link](https://discordapp.com/api/oauth2/authorize?client_id=601347755046076427&permissions=298855504&scope=bot). This will enable all bot functions, some of which you may never use (mainly granular user permissions). You can find explanation on how bot uses each permission below.
+Invite the bot using [this link](https://discordapp.com/api/oauth2/authorize?client_id=601347755046076427&permissions=298855504&scope=applications.commands%20bot). This will enable all bot functions, some of which you may never use (mainly granular user permissions). You can find explanation on how bot uses each permission below.
 
 ### First lobby
 Type `vm!lobbies add <channel_name>` in your guild's text channel, replace `<channel_name>` with the name of the channel that you want to make a lobby. Join this channel to verify that it's registered - it should create a new voice channel (a room) and move you to it. Bot will also copy lobby's capacity to the room. This is the basic functionality of Voice Manager.
