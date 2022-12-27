@@ -41,6 +41,7 @@ Matchmaking lobbies have configurable modes of matchmaking (`/matchmaking mode <
 * `min` - selects a least filled channel
 * `first` - selects the first available channel
 * `last` - selects the last available channel
+
 Matchmaking lobby will act differently depending on it's target, that's selected with `/matchmaking target`.
 If target is a category, then lobby will select out of channels that are in this category. If there are no channels available, then user is disconnected from the lobby. By default, matchmaking lobby target is its category.
 If target is a normal lobby, then matchmaking lobby will select out of that lobby's rooms. If there are no rooms available, then new room is created using target lobby's settings and user is moved there.
