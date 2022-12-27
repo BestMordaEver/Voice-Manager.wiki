@@ -26,7 +26,8 @@ There are several user commands, that room hosts can use to customize and modera
 * `bitrate` - allows use of `/room bitrate`
 * `manage` - all of the above, plus gives host **Manage Channels** permission in their room
 * `mute` - allows use of `/room mute/unmute` and `/chat mute/unmute`
-* `moderate` - same as `mute`, plus gives host **Move Members** permission in their room, `/room kick`, `/room lock`, `/room block/reserve` and `/chat hide/show`
+* `moderate` - same as `mute`, plus gives host **Move Members** permission in their room, `/room kick`, `/room lock`, `/room block/reserve` and `/chat hide/show`. Additionally, if bot has administrator privileges, it will grant **Manage Permissions** permission.
+
 Any control the bot gives, it gives over the room that the host is in. That control is revoked once they leave the channel.
 If you want to activate everything, allowing `manage` and `moderate` permissions will give full set of privileges.
 
