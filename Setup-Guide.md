@@ -32,10 +32,10 @@ Any control the bot gives, it gives over the room that the host is in. That cont
 If you want to activate everything, allowing `manage` and `moderate` permissions will give full set of privileges.
 
 ### Companion text chats
-Bot can create text chats along with rooms. To enable them, select a lobby and type `/companion enable`. Those chats will be visible only to users, that are in the room, and will get deleted along their room. You can change default chat name and category or enable chat logging using subcommands of `/companions`.
+Bot can create text chats along with rooms. To enable them, type `/companion enable` and select a lobby. Those chats will be visible only to users, that are in the room, and will get deleted along their room. You can change default chat name and category or enable chat logging using subcommands of `/companions` command.
 
 ### Matchmaking lobbies
-Matchmaking lobbies are a special type of lobbies, that move users to already existing channels. They will always respect channel capacity and reservations. You can create them with `/matchmaking add`.
+Matchmaking lobbies are a special type of lobbies, that move users to already existing channels. They will always respect channel capacity and reservations. You can make a channel into one by using `/matchmaking add` command.
 Matchmaking lobbies have configurable modes of matchmaking (`/matchmaking mode <mode_name>`). Here's a list:
 * `random` - selects a random available channel. This is the default mode
 * `max` - selects a most filled channel
@@ -56,4 +56,4 @@ You can enable use of user commands in normal voice channels. This can be done w
 ## Miscelanous
 ### Limitations
 Discord limits servers to have 500 channels at most, with 50 channels per category (no difference between voice and text channels). Bot will stop creating new channels if any of those caps is reached, so plan accordingly.
-You can manually reduce that limit with /server limit`. This will artificially reduce the 500 channels cap to whatever amount you need.
+You can manually reduce that limit with `/server limit`. This will artificially reduce the 500 channels cap to whatever amount you need.
