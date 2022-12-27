@@ -20,7 +20,7 @@ If you're not impressed with default "username's room" room names, you can chang
 By default, rooms will appear in the same category as the lobby and make room's capacity the same to what lobby has. You can change target category using `/lobby category` and customize capacity with `/lobby capacity`.
 
 ### Host permissions
-There are several user commands, that room hosts can use to customize and moderate their rooms (user guide is [here](https://github.com/BestMordaEver/Voice-Manager/wiki/User-Guide). You can enable those commands using `/lobby permissions <permission list>`. Command affects only selected permissions, you can omit other permissions if you want to leave them unchanged. List of available permissions is:
+There are several user commands, that room hosts can use to customize and moderate their rooms (user guide is [here](https://github.com/BestMordaEver/Voice-Manager/wiki/User-Guide)). You can enable those commands using `/lobby permissions <permission list>`. Command affects only selected permissions, you can omit other permissions if you want to leave them unchanged. List of available permissions is:
 * `rename` - allows use of `/room rename` and `/chat rename`
 * `resize` - allows use of `/room resize`
 * `bitrate` - allows use of `/room bitrate`
