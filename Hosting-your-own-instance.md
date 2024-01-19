@@ -17,12 +17,16 @@ Look here - https://github.com/BestMordaEver/Voice-Manager/releases
 * heartbeatChannel - text channel that contains the heartbeat message from the bot
 * heartbeatMessage - any message, previously sent by the bot. Can be sent via `/exec client:getChannel("HEARTBEAT CHANNEL ID"):send("blabla")` after slash commands are set up
 
-
 ## 3. Add your token
 Token is stored in token.lua
 
+## 3.5. (For Linux users) Install the sqlite3 package and initialize lit
+For sqlite3, I used `apt-get install sqlite3` on Debian
+
+For lit, I used the provided script `curl -L https://github.com/luvit/lit/raw/master/get-lit.sh | sh`. This will build lit in your `/usr/local/bin`
+
 ## 4. Initialize slash commands
-In initSlash.lua, substitute id and guild with your appropriate values. If you want to customize where and how slash commands can be used, scroll to the very end and delete or paste lines of code as needed:
+In initSlash.lua, substitute id with bot ID and guild with guild ID that you want to have secret admin commands. If you want to customize where and how slash commands can be used, scroll to the very end and delete or paste lines of code as needed:
 
 ```lua
 coroutine.wrap(function ()
@@ -41,21 +45,28 @@ end)()
 ```
 
 Save the file and run the script
-On Windows: 
-`cd /d c:\path\to\project\VoiceManager
-..\luvit.exe initSlash.lua`
+
+On Windows:
+```bash
+cd /d c:\path\to\project\VoiceManager
+..\luvit.exe initSlash.lua
+```
 
 On Linux:
-`cd /path/to/project/VoiceManager
-../luvit initSlash.lua`
+```sh
+cd /path/to/project/VoiceManager
+luvit initSlash.lua
+```
 
 ## 5. Run bot.lua via luvit
-On Windows: 
-`cd /d c:\path\to\project\VoiceManager
-..\luvit.exe bot.lua`
+On Windows:
+```bash
+cd /d c:\path\to\project\VoiceManager
+..\luvit.exe bot.lua
+```
 
 On Linux:
-`cd /path/to/project/
-curl -L https://github.com/luvit/lit/raw/master/get-lit.sh | sh
-cd VoiceManager
-../luvit bot.lua`
+```sh
+cd /path/to/project/VoiceManager
+luvit bot.lua
+```
