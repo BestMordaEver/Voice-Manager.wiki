@@ -11,13 +11,15 @@ Look here - https://github.com/BestMordaEver/Voice-Manager/releases
 * wakeUpFeed - text channel, that bot will message every time it's started up
 * statsFeed - text channel, that bot will message every day with current bot stats
 * stderr - text channel, that bot will message with errors it gets. If something goes wrong - I most likely won't be able to help without those messages
-* heartbeat - an automatic shutdown whenever bot becomes unresponsive. If set to true, bot will attempt to edit a message every minute and will shutdown if it fails five times in a row. If no, will ignore next two settings.
+* heartbeat - if true, bot will attempt shutdown any time it detects no connection for prolonged periods
+* dailyreboot - whether the bot will automatically shutdown after 24 hours. Only happens if there are no active users
+(DEPRECATED)
 * heartbeatChannel - text channel that contains the heartbeat message from the bot
 * heartbeatMessage - any message, previously sent by the bot. Can be sent via `/exec client:getChannel("HEARTBEAT CHANNEL ID"):send("blabla")` after slash commands are set up
-* dailyreboot - whether the bot will automatically shutdown after 24 hours. Only happens if there are no active users
+
 
 ## 3. Add your token
-Token is stored in token.lua.
+Token is stored in token.lua
 
 ## 4. Initialize slash commands
 In initSlash.lua, substitute id and guild with your appropriate values. If you want to customize where and how slash commands can be used, scroll to the very end and delete or paste lines of code as needed:
