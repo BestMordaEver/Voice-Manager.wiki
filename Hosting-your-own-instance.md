@@ -13,9 +13,6 @@ Look here - https://github.com/BestMordaEver/Voice-Manager/releases
 * stderr - text channel, that bot will message with errors it gets. If something goes wrong - I most likely won't be able to help without those messages
 * heartbeat - if true, bot will attempt shutdown any time it detects no connection for prolonged periods
 * dailyreboot - whether the bot will automatically shutdown after 24 hours. Only happens if there are no active users
-(DEPRECATED)
-* heartbeatChannel - text channel that contains the heartbeat message from the bot
-* heartbeatMessage - any message, previously sent by the bot. Can be sent via `/exec client:getChannel("HEARTBEAT CHANNEL ID"):send("blabla")` after slash commands are set up
 
 ## 3. Add your token
 Token is stored in token.lua
