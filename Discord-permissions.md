@@ -16,6 +16,12 @@ This permission is required to interact with channels. Bot won't be able to func
 ### Send Messages
 S/E. Required for `/companion greeting` to function.
 
+### Embed Links
+This permission is required to send any kind of non-ephemeral embedded message. Required for `/companion greeting` to function.
+
+### Attach Files
+S/E. Required for `/companion log` to function.
+
 ### Connect
 This permission is required to manage voice channels (for some reason). Bot won't be able to function without this permission. It's also required for `/room lock/unlock` and `/room block/unblock` commands to function.
 
