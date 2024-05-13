@@ -24,3 +24,6 @@ This permission is required for `/room mute` command to function.
 
 ### Move Members
 This permission is required to move users into their rooms and also to give hosts with `moderate` permission ability to disconnect users. Bot won't be able to function without this permission.
+
+### Administrator
+This permission is not enabled by default. If you enable it, bot will grant `Manage Roles` permission to hosts in `moderate`-enabled lobbies.
