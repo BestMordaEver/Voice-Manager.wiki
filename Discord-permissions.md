@@ -2,7 +2,7 @@
 Here's an extensive list of permissions that bot requires and explanations on what specific permissions do.
 
 ### Manage Roles
-This permission is required to give hosts some of their privileges. You can safely disable this permission if you're not going to use permissions `manage` or `moderate`.
+This permission is required to give hosts some of their privileges. You can safely disable this permission if you're not going to use permissions `manage`, `moderate` or `kick`.
 
 ### Manage Channels
 This permission is required to create new channels and manage them afterwards. Bot won't be able to function without this permission.
