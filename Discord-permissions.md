@@ -17,10 +17,10 @@ This permission is required to interact with channels. Bot won't be able to func
 S/E. Required for `/companion greeting` to function.
 
 ### Connect
-This permission is required to manage voice channels (for some reason). Bot won't be able to function without this permission. It's also required for `reservations`, `blocklist` and `lock` room commands to function.
+This permission is required to manage voice channels (for some reason). Bot won't be able to function without this permission. It's also required for `/room lock/unlock` and `/room block/unblock` commands to function.
 
 ### Speak
-This permission is required for `mute` room command to function.
+This permission is required for `/room mute` command to function.
 
 ### Move Members
 This permission is required to move users into their rooms and also to give hosts with `moderate` permission ability to disconnect users. Bot won't be able to function without this permission.
