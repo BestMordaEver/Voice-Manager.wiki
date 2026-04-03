@@ -27,17 +27,21 @@ In initSlash.lua, substitute id with bot ID and guild with guild ID that you wan
 
 ```lua
 coroutine.wrap(function ()
-	print(CommandManager.overwriteGlobalCommands(commandsStructure))
---1 ^ this will enable all normal commands on all servers that host your bot
-	print(CommandManager.overwriteGuildCommands(guild, commandsStructure))
---2 ^ this will enable all normal commands on the server, id of which you pasted above
-	for _,command in ipairs(debugCommands) do print(CommandManager.createGuildCommand(guild, command)) end
---3 ^ this will enable `/exec` and `/shutdown` on the server, id of which you pasted above
-	for _,command in ipairs(CommandManager.getGuildCommands(guild)) do print(CommandManager.deleteGlobalCommand(command.id)) end
---4 ^ this will remove all slash commands for the bot on all servers that host it
-	for _,command in ipairs(CommandManager.getGuildCommands(guild)) do print(CommandManager.deleteGuildCommand(guild, command.id)) end
---5 ^ this will remove slash commands (including `/exec` and `/shutdown`) for the bot on the server, id of which you pasted above
---  ^ this only affects commands created via 2 and 3
+	-- 1 enable all normal commands on all servers that host your bot
+	print(CommandManager.overwriteGlobalCommands(commands[1]))
+
+	-- 2 enable all normal commands on the server, id of which you pasted above
+	print(CommandManager.overwriteGuildCommands(guild, commands[1]))
+
+	-- 3 enable `/exec` and `/shutdown` on the server, id of which you pasted above
+	for _,command in ipairs(commands[2]) do print(CommandManager.createGuildCommand(guild, command)) end
+
+	-- 4 remove all slash commands for the bot on all servers that host it
+	print(CommandManager.overwriteGlobalCommands({}))
+
+	-- 5 remove slash commands (including `/exec` and `/shutdown`) for the bot on the server, id of which you pasted above
+	-- only affects commands created via 2 and 3
+	print(CommandManager.overwriteGuildCommands(guild, {}))
 end)()
 ```
 
